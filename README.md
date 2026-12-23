@@ -1,4 +1,4 @@
-# FPGA_Functionality_Verifier
+# FPGA board bring-up test (Opal Kelly XEM7310)
 
 Go/no-go bring-up test for Opal Kelly XEM7310-A75 boards (Artix-7 XC7A75T). It checks that a board enumerates
 over USB, accepts a bitstream, and passes data in both directions through FrontPanel, and it walks the eight
